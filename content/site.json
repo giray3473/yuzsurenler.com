@@ -1,0 +1,75 @@
+{
+  "name": "Yüzsürenler",
+  "legalName": "Yüzsürenler Telefon Santral Hizmetleri",
+  "tagline": "Bildiğiniz iletişimin ötesi",
+  "founded": 1978,
+  "city": "Bursa",
+  "region": "Bursa ve çevre iller",
+  "phone": "(224) 256-9900",
+  "phoneHref": "tel:+902242569900",
+  "email": "info@yuzsurenler.com",
+  "address": "Bursa, Türkiye",
+  "hero": {
+    "eyebrow": "1978'den bu yana Bursa",
+    "title": "Kesintisiz İletişim Altyapısı",
+    "description": "Telefon santralleri, IP iletişim ve teknik serviste köklü uzmanlık. Her ölçekteki işletme için güvenilir kurulum, bakım ve destek.",
+    "primaryCta": { "label": "Teklif Alın", "href": "/iletisim" },
+    "secondaryCta": { "label": "Hemen Ara", "href": "tel:+902242569900" }
+  },
+  "trust": [
+    { "label": "Kuruluş", "value": "1978" },
+    { "label": "Hizmet Bölgesi", "value": "Bursa & Çevre" },
+    { "label": "Odak", "value": "Santral & IP İletişim" }
+  ],
+  "about": {
+    "eyebrow": "Hakkımızda",
+    "title": "Köklü Tecrübe. Güvenilir Hizmet.",
+    "lead": "Yüzsürenler; 1978 yılından bu yana iletişim ve haberleşme sektörünün öncü kuruluşlarından biri olarak Bursa ve çevre illere hizmet vermektedir.",
+    "body": "Telefon santralleri, analog–dijital–IP sistemler, video konferans, ses ve veri iletişimi, yapısal kablolama, anons sistemleri alanlarında montaj, servis ve teknik destek sunuyoruz. Karel, Telesis, Panasonic, Ericsson-LG, Aastra, Samsung ve Yealink markalarının çözümlerini güvenilir hizmet anlayışıyla hayata geçiriyoruz.",
+    "stats": [
+      { "value": 48, "suffix": "+", "label": "Yıllık tecrübe" },
+      { "value": 6, "suffix": "", "label": "Ana hizmet alanı" },
+      { "value": 8, "suffix": "+", "label": "Marka portföyü" }
+    ]
+  },
+  "mission": "Müşteri taleplerini taahhüt edildiği şekilde karşılamak, zamanında teslim ettiğimiz kaliteli ürünlerimiz ve hızlı ve güvenilir hizmetlerimiz ile mutlak müşteri memnuniyeti sağlamak.",
+  "vision": "Ürünlerimiz, çözümlerimiz, satış sonrası hizmetlerimizle sağladığımız güvenilirlik ve yüksek iş ahlakımız ile müşterilerin ilk tercihi olarak, çalışanlarımız ve müşterilerimiz için değer yaratan bir şirket olmak.",
+  "quality": {
+    "intro": "Firmamızın kalite politikası; ürün kalitesi, müşteri memnuniyeti, teknoloji takibi, eğitim ve takım ruhu, sürekli gelişim, etik ve çevre duyarlılığı üzerine kurulmuştur. Firmamız bu kalite anlayışını her türlü üretim ve hizmet çalışmalarında özenle ve sürekli olarak uygulamaktadır.",
+    "sections": [
+      {
+        "title": "Ürün Kalitesi",
+        "body": "Ürünlerimizin ülke ve dünya standartlarına uygun ve güvenli olması, tüm birimlerimizde ve çalışanlarımızda ilke olarak benimsenmiştir. İnsan ve hayvan sağlığını etkileyen kalite zincirinin bir halkası olduğumuzun bilincindeyiz."
+      },
+      {
+        "title": "Müşteri Memnuniyeti",
+        "body": "Ürün ve hizmetlerimizle memnun edemeyeceğimiz, ihtiyaçlarını karşılayamayacağımız müşterilerle birlikteliğimizin sürekli olmayacağının bilinci ile her adımda özenli ve dikkatli davranmaktayız."
+      },
+      {
+        "title": "Teknoloji Takibi",
+        "body": "Ürünlerimizin ve hizmetlerimizin dünya standartlarında devam etmesi için her türlü teknolojik gelişmeyi izlemekte ve çalışmalarımıza uyarlamaktayız."
+      },
+      {
+        "title": "Eğitim ve Ekip Ruhu",
+        "body": "Ekip anlayışı ve eğitim, her kademede ön planda tutularak, birimler ve kişiler arasında sinerjistik etki, destek ve dayanışma içinde faaliyet göstermekteyiz."
+      },
+      {
+        "title": "Sürekli Gelişim",
+        "body": "Gelişmede durağanlığın gerileme ile eş anlamlı olduğu bilinciyle, hizmet anlayışını ve üretim hedeflerini değişen koşullara ve teknolojiye adapte ederken, aynı zamanda kurumsal yapıyı yenileyerek gelişmeye devam etmekteyiz."
+      },
+      {
+        "title": "Etik ve Çevre",
+        "body": "Üretim, yönetim ve pazarlama çalışmalarında etik değerleri koruyarak ve her türlü faaliyetlerimizi çevre duyarlılığına özen göstererek sürdürmeye kararlıyız."
+      }
+    ],
+    "closing": "Kalite politikamız çalışanlara duyurulur ve anlaşılması sağlanır. Yönetimin Gözden Geçirme Prosedürüne uygun olarak yapılan toplantılarda belli periyotlarla üst yönetim tarafından değerlendirilerek, gerekli ise güncellenir."
+  },
+  "career": {
+    "intro": "Başvurduğunuz bu ilan genel başvuru niteliğindedir. Belirli bir pozisyona bağlı olarak yayınlanmamaktadır. Çalışmak istediğiniz bölüm, pozisyon ve kariyer hedeflerinizi belirten açıklamayı yazabilirsiniz. Özgeçmişiniz ileride oluşabilecek uygun pozisyonlarda değerlendirilecek ve niteliklerinize uygun bir pozisyon oluşması halinde sizinle irtibata geçilecektir. Firmamıza göstermiş olduğunuz ilgiden dolayı teşekkür eder, çalışma yaşamınızda başarılar dileriz."
+  },
+  "cta": {
+    "title": "Projenizi Birlikte Konuşalım",
+    "description": "Santral kurulumu, IP geçişi veya teknik servis ihtiyacınız için ekibimiz size en doğru çözümü önerir.",
+    "button": { "label": "İletişime Geçin", "href": "/iletisim" }
+  }
+}

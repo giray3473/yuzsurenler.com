@@ -1,0 +1,10 @@
+[
+  { "name": "Karel", "slug": "karel" },
+  { "name": "Panasonic", "slug": "panasonic" },
+  { "name": "Ericsson-LG", "slug": "ericsson-lg" },
+  { "name": "Samsung", "slug": "samsung" },
+  { "name": "Telesis", "slug": "telesis" },
+  { "name": "Aastra", "slug": "aastra" },
+  { "name": "Yealink", "slug": "yealink" },
+  { "name": "Gigaset", "slug": "gigaset" }
+]

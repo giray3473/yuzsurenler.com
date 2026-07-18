@@ -1,0 +1,172 @@
+[
+  {
+    "slug": "karel",
+    "title": "Karel Ürünleri",
+    "short": "IP telefonlar, santraller ve entegrasyon çözümleri",
+    "description": "Karel markası altında IP telefonlar, kablolu telefonlar, operatör setleri, GSM terminalleri ve küçük–büyük ölçekli telefon santralleri.",
+    "image": "https://images.unsplash.com/photo-1423666639041-f56000c27a9a?auto=format&fit=crop&w=1200&q=80",
+    "items": [
+      "IP Telefonlar",
+      "Kablolu Telefonlar",
+      "Operatör / Özel Telefon Setleri",
+      "Entegrasyon Ürünleri",
+      "GSM Terminalleri",
+      "Küçük Ölçekli Santraller",
+      "Orta Ölçekli Santraller",
+      "Büyük Ölçekli Santraller"
+    ]
+  },
+  {
+    "slug": "panasonic",
+    "title": "Panasonic Ürünleri",
+    "short": "Kurumsal telefon santralleri",
+    "description": "Panasonic santral çözümleri ile işletmenize uygun, güvenilir iletişim altyapısı.",
+    "image": "https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=1200&q=80",
+    "items": ["Santraller"]
+  },
+  {
+    "slug": "ericsson-lg",
+    "title": "Ericsson-LG Ürünleri",
+    "short": "IP haberleşme ve iPECS sistemleri",
+    "description": "IP haberleşme sistemleri, IP telefonlar, sayısal telefonlar, Wi-Fi IP, DECT ve kulaklık çözümleri.",
+    "image": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1200&q=80",
+    "items": [
+      "IP Haberleşme Sistemleri",
+      "IP Tabanlı Sistemler",
+      "Sayısal IP Uyumlu Sistemler",
+      "IP Telefonlar",
+      "Sayısal Telefonlar",
+      "Analog Telefonlar",
+      "Wi-Fi IP Telefonlar",
+      "DECT Telefonlar",
+      "Kulaklıklar"
+    ]
+  },
+  {
+    "slug": "aastra",
+    "title": "Aastra Ürünleri",
+    "short": "Telefon santralleri ve telefonlar",
+    "description": "Aastra telefon santralleri ve telefon setleri ile kurumsal iletişim çözümleri.",
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+    "items": ["Telefon Santralleri", "Telefonlar"]
+  },
+  {
+    "slug": "samsung",
+    "title": "Samsung Ürünleri",
+    "short": "Santral, IP ve dijital telefonlar",
+    "description": "Samsung santraller, IP telefonlar ve dijital telefon çözümleri.",
+    "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
+    "items": ["Santraller", "IP Telefonlar", "Dijital Telefonlar"]
+  },
+  {
+    "slug": "telesis",
+    "title": "Telesis Ürünleri",
+    "short": "IP hibrit ve pure IP santraller",
+    "description": "IP hibrit santraller, pure IP santraller, özel yazılımlar, IP DECT, çağrı merkezi çözümleri ve telefon setleri.",
+    "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+    "items": [
+      "IP Hibrit Santraller",
+      "Pure IP Santraller",
+      "Özel Yazılımlar",
+      "IP DECT Sistem",
+      "Çağrı Merkezi Çözümleri",
+      "Telefon Setleri"
+    ]
+  },
+  {
+    "slug": "gigaset",
+    "title": "Gigaset Ürünleri",
+    "short": "Kablosuz ve DECT iletişim",
+    "description": "Gigaset kablosuz ve DECT telefon çözümleri ile esnek ofis iletişimi.",
+    "image": "https://images.unsplash.com/photo-1520923642038-b4259acecbd7?auto=format&fit=crop&w=1200&q=80",
+    "items": ["Kablosuz Telefonlar", "DECT Sistemler"]
+  },
+  {
+    "slug": "video-konferans",
+    "title": "Video Konferans Sistemleri",
+    "short": "Toplantı odası ve uzaktan görüşme",
+    "description": "Kurumsal video konferans sistemleri ile ekiplerinizi her yerden bir araya getirin.",
+    "image": "https://images.unsplash.com/photo-1560439514-4e9645039924?auto=format&fit=crop&w=1200&q=80",
+    "items": ["Toplantı Odası Sistemleri", "Kurumsal Video Konferans"]
+  },
+  {
+    "slug": "cevresel-donanimlar",
+    "title": "Çevresel Donanımlar",
+    "short": "Santral ve iletişim yan ekipmanları",
+    "description": "Telefon santrali ve IP iletişim altyapınızı tamamlayan çevresel donanımlar.",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "items": ["Çevresel Kartlar", "Adaptör ve Aksesuarlar"]
+  },
+  {
+    "slug": "ses-konferans",
+    "title": "Ses Konferans Sistemleri",
+    "short": "Toplantı ve konferans ses çözümleri",
+    "description": "Profesyonel ses konferans sistemleri ile net ve kesintisiz toplantılar.",
+    "image": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=1200&q=80",
+    "items": ["Konferans Üniteleri", "Ses Sistemleri"]
+  },
+  {
+    "slug": "network",
+    "title": "Network Ürünleri",
+    "short": "Ağ ve yapısal kablolama ürünleri",
+    "description": "Data ve yapısal kablolama, switch ve network altyapı ürünleri.",
+    "image": "https://images.unsplash.com/photo-1544197150-b99a580bb7a2?auto=format&fit=crop&w=1200&q=80",
+    "items": ["Switch ve Router", "Yapısal Kablolama", "Aktif Network Cihazları"]
+  },
+  {
+    "slug": "kulaklik",
+    "title": "Kulaklık Ürünleri",
+    "short": "Sennheiser ve Jabra çözümleri",
+    "description": "Çağrı merkezi ve ofis kullanımı için Sennheiser ve Jabra kulaklık sistemleri.",
+    "image": "https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=1200&q=80",
+    "items": ["Sennheiser", "Jabra"]
+  },
+  {
+    "slug": "yealink",
+    "title": "Yealink Ürünleri",
+    "short": "IP telefon ve UC çözümleri",
+    "description": "Yealink IP telefonlar ve unified communications ürünleri.",
+    "image": "https://images.unsplash.com/photo-1584438784894-089d6a62b8fa?auto=format&fit=crop&w=1200&q=80",
+    "items": ["IP Telefonlar", "UC Çözümleri"]
+  },
+  {
+    "slug": "fct-gsm",
+    "title": "FCT-GSM Çözümleri",
+    "short": "GSM gateway ve FCT ürünleri",
+    "description": "FCT ve GSM gateway çözümleri ile esnek hat ve mobil entegrasyon.",
+    "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1200&q=80",
+    "items": ["GSM Gateway", "FCT Çözümleri"]
+  },
+  {
+    "slug": "ses-kayit",
+    "title": "Ses Kayıt Sistemleri",
+    "short": "Bircom, Sys ve Teknikon",
+    "description": "Kurumsal ses kayıt sistemleri: Bircom, Sys ve Teknikon çözümleri.",
+    "image": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=1200&q=80",
+    "items": ["Bircom", "Sys", "Teknikon"]
+  },
+  {
+    "slug": "sesli-yanit",
+    "title": "Sesli Yanıt Sistemleri",
+    "short": "IVR ve otomatik yanıt",
+    "description": "Sesli yanıt (IVR) sistemleri ile çağrı yönlendirme ve otomatik karşılama.",
+    "image": "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=80",
+    "items": ["IVR Sistemleri", "Otomatik Karşılama"]
+  },
+  {
+    "slug": "cagri-merkezi",
+    "title": "Çağrı Merkezi Çözümleri",
+    "short": "Contact center altyapısı",
+    "description": "Çağrı merkezi yazılım ve donanım çözümleri ile müşteri deneyimini güçlendirin.",
+    "image": "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1200&q=80",
+    "items": ["Çağrı Merkezi Yazılımları", "Agent Çözümleri"]
+  },
+  {
+    "slug": "guvenlik-kamera",
+    "title": "Güvenlik ve Kamera Sistemleri",
+    "short": "Güvenlik ve görüntüleme",
+    "description": "Güvenlik ve kamera sistemleri ile tesis ve ofis güvenliğinizi destekleyin.",
+    "image": "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=1200&q=80",
+    "items": ["IP Kameralar", "Kayıt Sistemleri", "Güvenlik Çözümleri"]
+  }
+]

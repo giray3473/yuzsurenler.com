@@ -1,0 +1,80 @@
+[
+  {
+    "slug": "telefon-santralleri",
+    "number": "01",
+    "title": "Telefon Santralleri",
+    "short": "Analog, dijital ve hibrit santral çözümleri",
+    "description": "Küçük işletmeden kurumsal ölçeğe kadar telefon santrali satışı, montajı ve konfigürasyonu. Karel, Panasonic, Ericsson-LG ve diğer marka platformlarında uçtan uca hizmet.",
+    "highlights": [
+      "Analog, dijital ve hibrit santral sistemleri",
+      "Kapasite planlama ve hat yönetimi",
+      "Kurulum, programlama ve kullanıcı eğitimi"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "ip-iletisim",
+    "number": "02",
+    "title": "IP İletişim Çözümleri",
+    "short": "Her platformda verimli iletişim",
+    "description": "IP/TDM hibrit platformlar, softswitch ve VoIP altyapısı ile ölçeklenebilir, maliyet etkin kurumsal iletişim.",
+    "highlights": [
+      "IP telefon ve hibrit santral platformları",
+      "Mevcut altyapıya sorunsuz entegrasyon",
+      "Uzak ofis ve çok lokasyonlu yapılar"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "video-ses-konferans",
+    "number": "03",
+    "title": "Video & Ses Konferans",
+    "short": "Toplantı odası ve uzaktan iletişim",
+    "description": "Video konferans ve ses konferans sistemleriyle ekiplerinizi her yerden güvenilir şekilde bir araya getirin.",
+    "highlights": [
+      "Toplantı odası çözümleri",
+      "Ses konferans sistemleri",
+      "Kurulum ve teknik destek"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "network-kablolama",
+    "number": "04",
+    "title": "Network & Kablolama",
+    "short": "Data ve yapısal kablolama",
+    "description": "Ses ve veri iletişimi için network ürünleri, data ve yapısal kablolama ile sağlam altyapı kurulumu.",
+    "highlights": [
+      "Yapısal kablolama",
+      "Network ürünleri ve aktif cihazlar",
+      "Altyapı test ve dokümantasyon"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "cagri-merkezi",
+    "number": "05",
+    "title": "Çağrı Merkezi & Ses Kayıt",
+    "short": "IVR, çağrı merkezi ve kayıt sistemleri",
+    "description": "Sesli yanıt (IVR), çağrı merkezi çözümleri ve ses kayıt sistemleriyle müşteri deneyimini güçlendirin.",
+    "highlights": [
+      "Çağrı merkezi çözümleri",
+      "Ses kayıt sistemleri",
+      "Sesli yanıt (IVR) sistemleri"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "teknik-servis",
+    "number": "06",
+    "title": "Teknik Servis & Destek",
+    "short": "Bakım, onarım ve kesintisiz destek",
+    "description": "Bakım, onarım, montaj ve demontaj hizmetleriyle sistemlerinizin kesintisiz çalışmasını sağlıyoruz.",
+    "highlights": [
+      "Periyodik bakım anlaşmaları",
+      "Arıza müdahale ve onarım",
+      "Montaj, demontaj ve taşıma"
+    ],
+    "featured": false
+  }
+]
