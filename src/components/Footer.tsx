@@ -75,7 +75,20 @@ export function Footer() {
           <p>
             © {year} {site.name}. Tüm hakları saklıdır.
           </p>
-          <p>Telefon Santral Hizmetleri · Bursa</p>
+          <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
+            <span>Telefon Santral Hizmetleri · Bursa </span>
+            <span className="hidden text-white/25 sm:inline" aria-hidden>
+              ·
+            </span>
+            <a
+              href={site.credit.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-gold transition hover:text-gold-soft"
+            >
+              {site.credit.label}
+            </a>
+          </p>
         </div>
       </div>
     </footer>

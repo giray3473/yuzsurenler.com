@@ -71,5 +71,9 @@
     "title": "Projenizi Birlikte Konuşalım",
     "description": "Santral kurulumu, IP geçişi veya teknik servis ihtiyacınız için ekibimiz size en doğru çözümü önerir.",
     "button": { "label": "İletişime Geçin", "href": "/iletisim" }
+  },
+  "credit": {
+    "label": "Created by Onion Development",
+    "href": "https://oniondevelopment.com.tr/"
   }
 }
